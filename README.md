@@ -40,10 +40,7 @@ Through AI-focused engineering projects, I review backend and frontend code, deb
  
 **AI Evaluation**
  
-<img src="assets/llm-evaluation.svg" height="104" alt="LLM Evaluation" />
-<img src="assets/code-preference.svg" height="104" alt="Code Preference Evaluation" />
-<img src="assets/prompt-engineering.svg" height="104" alt="Prompt Engineering" />
-<img src="assets/review-debug.svg" height="104" alt="Code Review and Debugging" />
+<img src="assets/ai-skills.svg" width="560" alt="AI evaluation skills: LLM Evaluation, Code Preference, Prompt Engineering, Review and Debug" />
  
 ## 🤖 AI Evaluation
  
