@@ -4,7 +4,7 @@
  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=4DFF88&center=true&vCenter=true&width=600&lines=Backend+Engineer;Node.js+%C2%B7+Express+%C2%B7+PostgreSQL;Building+scalable+APIs;Reviewing+AI-written+code)](https://ahmedhossameissa1.github.io/my-portfolio/)
  
-📍 Alexandria, Egypt &nbsp;•&nbsp; 🟢 Open to backend roles
+📍 Alexandria, Egypt &nbsp;•&nbsp; 🟢 Open to software roles
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-4dff88?style=for-the-badge&logo=googlechrome&logoColor=030604)](https://ahmedhossameissa1.github.io/my-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-hossam-a426aa2b1/)
@@ -65,19 +65,13 @@ Through AI-focused engineering projects, I review backend and frontend code, deb
 | 📚 [**Bookly App**](https://github.com/AhmedHossamEissa1/Bookly_App) | Book discovery app using MVVM and the Google Books API. | Flutter, REST API |
  
 More on my [portfolio](https://ahmedhossameissa1.github.io/my-portfolio/) or in the repositories below.
- 
-## 📊 GitHub Stats
- 
-<div align="center">
- 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmedHossamEissa1&show_icons=true&hide_border=true&bg_color=030604&title_color=4dff88&text_color=c6f3d2&icon_color=4dff88" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedHossamEissa1&layout=compact&hide_border=true&bg_color=030604&title_color=4dff88&text_color=c6f3d2" alt="Top languages" />
- 
-</div>
+
+
+
  
 ## 📫 Let's connect
  
-Open to backend roles. Let's build something.
+Open to software roles. Let's build something.
 📧 [ahmedhossameissa25@gmail.com](mailto:ahmedhossameissa25@gmail.com)
  
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2fbf65,100:030604&height=100&section=footer" alt="" />
