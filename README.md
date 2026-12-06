@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AhmedHossamEissa1/AhmedHossamEissa1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Hi+I'm+Ahmed+Hossam;Software+Engineer;Flutter+%7C+PHP+%7C+C%2B%2B)
 
-Here are some ideas to get you started:
+🌐 [My Portfolio](https://ahmedhossameissa1.github.io/my-portfolio/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 🛠 Skills
+
+![Skills](https://skillicons.dev/icons?i=flutter,dart,php,cpp,python,git,github)
+
+## 📊 Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=AhmedHossamEissa1&show_icons=true&theme=tokyonight)
