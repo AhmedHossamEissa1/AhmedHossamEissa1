@@ -2,7 +2,7 @@
  
 <div align="center">
  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=4DFF88&center=true&vCenter=true&width=600&lines=Backend+Engineer;Node.js+%C2%B7+Express+%C2%B7+PostgreSQL;Building+scalable+APIs;Reviewing+AI-written+code)](https://ahmedhossameissa1.github.io/my-portfolio/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=4DFF88&center=true&vCenter=true&width=600&lines=Backend+Engineer;Node.js+%C2%B7+Express+%C2%B7+PostgreSQL;Building+scalable+APIs;AI+Code+Evaluation+%C2%B7+Prompt+Engineering)](https://ahmedhossameissa1.github.io/my-portfolio/)
  
 📍 Alexandria, Egypt &nbsp;•&nbsp; 🟢 Open to software roles
  
@@ -21,13 +21,14 @@ Through AI-focused engineering projects, I review backend and frontend code, deb
  
 - 🎓 B.Sc. Computer & Communication Engineering, Alexandria University (2020 – 2025), GPA **3.54 / 4.0**
 - 🤖 **300+** AI code evaluation tasks completed
+- ✍️ Hands-on with **prompt engineering** and **code preference evaluation** for LLMs
 - 🛠 Military service completed
  
 ## 🧰 Tech Stack
  
 **Backend**
  
-![Node.js](https://skillicons.dev/icons?i=nodejs,express,postgres,docker)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,docker)
  
 **Frontend & Mobile**
  
@@ -36,6 +37,22 @@ Through AI-focused engineering projects, I review backend and frontend code, deb
 **Also**
  
 ![Tools](https://skillicons.dev/icons?i=php,git,github)
+ 
+**AI Evaluation**
+ 
+<img src="assets/llm-evaluation.svg" height="104" alt="LLM Evaluation" />
+<img src="assets/code-preference.svg" height="104" alt="Code Preference Evaluation" />
+<img src="assets/prompt-engineering.svg" height="104" alt="Prompt Engineering" />
+<img src="assets/review-debug.svg" height="104" alt="Code Review and Debugging" />
+ 
+## 🤖 AI Evaluation
+ 
+At **Outlier** I work on improving LLMs through code-focused evaluation:
+ 
+- **LLM evaluation:** review model responses for correctness, code quality and instruction following, and flag code that misses explicit or implicit requirements.
+- **Code preference evaluation:** compare multiple AI-written solutions side by side and pick the most efficient and maintainable one.
+- **Prompt engineering:** write and refine prompts that test model behavior and expose weaknesses.
+- **Code review & debugging:** find bugs, logic errors and incomplete implementations in Node.js and React.js projects, and validate behavior against expected outputs and test cases.
  
 ## 💼 Experience
  
@@ -48,7 +65,7 @@ Through AI-focused engineering projects, I review backend and frontend code, deb
 <details>
 <summary><b>What I did</b></summary>
  
-- **Outlier:** evaluated AI-generated backend/frontend code, debugged React.js and Node.js projects, and compared solutions on correctness, quality, and instruction following.
+- **Outlier:** completed 300+ evaluation tasks: code review, debugging, solution comparison and code preference ranking for AI-generated backend and frontend code.
 - **TeknoSoft:** built REST APIs with Node.js, Express and PostgreSQL, including an authentication app (registration, login, Google Sign-In) and a To-Do app with user-specific data.
 - **RMZTECH:** built *Quoraa*, a fully responsive web app with Vue.js and Tailwind CSS.
  
@@ -65,9 +82,6 @@ Through AI-focused engineering projects, I review backend and frontend code, deb
 | 📚 [**Bookly App**](https://github.com/AhmedHossamEissa1/Bookly_App) | Book discovery app using MVVM and the Google Books API. | Flutter, REST API |
  
 More on my [portfolio](https://ahmedhossameissa1.github.io/my-portfolio/) or in the repositories below.
-
-
-
  
 ## 📫 Let's connect
  
